@@ -7,3 +7,4 @@ Every image here appears in live emails, so deleting or renaming a file breaks t
 
 Make new files with the PFP Signature Builder; it names them correctly.
 Public repo: images only, nothing else goes here.
+
